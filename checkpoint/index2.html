@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index2.css">
+</head>
+<body>
+     <div class="container">
+        <form id="profileForm">
+            <h2>Tạo hồ sơ cá nhân</h2>
+
+            <input type="text" id="name" placeholder="Họ tên" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="text" id="phone" placeholder="Số điện thoại" required>
+            <input type="text" id="address" placeholder="Địa chỉ" required>
+            <input type="url" id="avatar" placeholder="Link ảnh đại diện" required>
+
+            <button type="submit">Lưu hồ sơ</button>
+        </form>
+
+        <div class="profile">
+            <h2>Hồ sơ cá nhân</h2>
+            <img id="showAvatar" src="https://via.placeholder.com/130" alt="Avatar">
+            <p id="showName">Chưa có dữ liệu</p>
+            <p id="showEmail"></p>
+            <p id="showPhone"></p>
+            <p id="showAddress"></p>
+        </div>
+
+    </div>
+    <script src="./index2.js"></script>
+</body>
+</html>
